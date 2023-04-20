@@ -1,1 +1,2 @@
-As it stands, Open Assistant is too hardware hungry and requires a GPU with [a lot of RAM](https://github.com/LAION-AI/Open-Assistant/issues/517#issuecomment-1510365759). This would also make the bot very slow. As an alternative, NLP will be introduced gradually so that the bot can also run comfortably on a Raspberry Pi Zero.
+As it stands, Open Assistant is too hardware hungry and requires a GPU with [a lot of RAM](https://github.com/LAION-AI/Open-Assistant/issues/517#issuecomment-1510365759). 
+This would also make the bot very slow. As an alternative, NLP will be introduced gradually so that the bot can also run comfortably on a Raspberry Pi Zero.
